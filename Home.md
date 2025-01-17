@@ -4,7 +4,7 @@ StudyInterrupt is an AI-powered browser extension designed to keep users account
 
 <br>
 
-# Contributors:
+# Contributors (group 24 on Brightspace):
 
 Liam - 300251443 - ljuli048@uOttawa.ca
 
@@ -15,3 +15,9 @@ André - 300215137 - alepa042@uottawa.ca
 Luca - 300161017 - lbala022@uottawa.ca
 
 Olivier Guindon - 300236168 - oguin073@uottawa.ca
+
+<br>
+
+# Client:
+
+Kalonji Kalala - hkalonji@uottawa.ca
