@@ -29,3 +29,4 @@
 ## 4. For next meeting
 - Discuss first client meeting
 - Prepare shared Google Sheet document for requirements tracking
+- Next meeting Monday January 27th 2025 at 3pm EST.
