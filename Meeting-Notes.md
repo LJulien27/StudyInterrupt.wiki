@@ -25,3 +25,4 @@
 - PyCharmIDE for backend / VS Code for frontend
 - PyTest for backend testing / Playwright for frontend testing
 - TypeScript instead of JavaScript
+
