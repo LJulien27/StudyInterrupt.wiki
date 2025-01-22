@@ -26,3 +26,6 @@
 - PyTest for backend testing / Playwright for frontend testing
 - TypeScript instead of JavaScript
 
+## 4. For next meeting
+- Discuss first client meeting
+- Prepare shared Google Sheet document for requirements tracking
