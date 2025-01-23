@@ -54,10 +54,11 @@ In order to consider this a success, we need :
 * organized requirements artefacts.
 
 
-General Overview of the Anticipated Architecture for the StudyInterrupt Chrome Extension
+#  Anticipated Architecture
+
 The StudyInterrupt Chrome Extension will be built using modern web technologies and designed with modularity, scalability, and efficiency in mind. Below is a general overview of the technologies, tools, and services we anticipate using. We must state that this is only the expected architecture and we may add or change anything on a case by case basis. We will follow the Onion software architecture model. We still start development for the chrome web browser and then extend support for other browsers.
 
-Core Technologies
+## Core Technologies
 Frontend Development:
 Languages: JavaScript, HTML, and CSS will form the core of the extension’s user interface and content scripts.
 Frameworks/Libraries: We plan on using React.js to create an appealing UI for our customers.
@@ -67,7 +68,7 @@ Frameworks: Flask or django for backend services
 Browser APIs:
 Chrome’s extension APIs will be used for managing permissions, handling browser events, injecting scripts, and accessing local storage.
 
-Hosting and Infrastructure
+## Hosting and Infrastructure
 To support the extension and backend functionality, the following services will be used:
 Chrome Web Store
 The extension itself will be packaged and published on the Chrome Web Store for distribution. This platform will handle installation and automatic updates.
