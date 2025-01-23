@@ -70,12 +70,12 @@ Chrome’s extension APIs will be used for managing permissions, handling browse
 
 ## Hosting and Infrastructure
 To support the extension and backend functionality, the following services will be used:
-* Chrome Web Store
+* <b>Chrome Web Store:</b>
 The extension itself will be packaged and published on the Chrome Web Store for distribution. This platform will handle installation and automatic updates.
-* Database
+* <b>Database:</b>
 MySQL will be used for storing user accounts, structured user preferences, progress data, and task history.
-* File Storage
+* <b>File Storage:</b>
 AWS S3 Storage will be used for storing user-uploaded course material.
-* AI Models
+* <b>AI Models:</b>
 OpenAI’s APIs will be used for the creation of quizzes and and any other content we generate for the user  
 
