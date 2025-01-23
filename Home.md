@@ -52,3 +52,29 @@ In order to consider this a success, we need :
 * weekly team meeting and client meeting notes,
 * code comments and documentation,
 * organized requirements artefacts.
+
+
+General Overview of the Anticipated Architecture for the StudyInterrupt Chrome Extension
+The StudyInterrupt Chrome Extension will be built using modern web technologies and designed with modularity, scalability, and efficiency in mind. Below is a general overview of the technologies, tools, and services we anticipate using. We must state that this is only the expected architecture and we may add or change anything on a case by case basis. We will follow the Onion software architecture model. We still start development for the chrome web browser and then extend support for other browsers.
+
+Core Technologies
+Frontend Development:
+Languages: JavaScript, HTML, and CSS will form the core of the extension’s user interface and content scripts.
+Frameworks/Libraries: We plan on using React.js to create an appealing UI for our customers.
+Backend Development:
+Languages: Python (for AI/ML integration) Python is particularly well-suited for natural language processing (NLP) and AI tasks which we will be integrating into our extension
+Frameworks: Flask or django for backend services
+Browser APIs:
+Chrome’s extension APIs will be used for managing permissions, handling browser events, injecting scripts, and accessing local storage.
+
+Hosting and Infrastructure
+To support the extension and backend functionality, the following services will be used:
+Chrome Web Store
+The extension itself will be packaged and published on the Chrome Web Store for distribution. This platform will handle installation and automatic updates.
+Database
+MySQL will be used for storing user accounts, structured user preferences, progress data, and task history.
+File Storage
+AWS S3 Storage will be used for storing user-uploaded course material.
+AI Models
+OpenAI’s APIs will be used for the creation of quizzes and and any other content we generate for the user  
+
