@@ -94,4 +94,4 @@ Below is a general overview of a few potential risks that we may encounter in th
 
 ## 3. Technical Risks
 * Using an AI API for quiz generation can present challenges when it comes to accuracy, relevance and quality of generated content. Our limited control over quality of AI-generated output can lead to user dissatisfaction.
-*Real-time monitoring of browser activity for non-productive activity can lead to intensive resource usage. Potentially, this could slow down browser performance and cause crashes. A solution would be to use efficient algorithms and offload AI processing to the backend.
+* Real-time monitoring of browser activity for non-productive activity can lead to intensive resource usage. Potentially, this could slow down browser performance and cause crashes. A solution would be to use efficient algorithms and offload AI processing to the backend.
