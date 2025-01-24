@@ -79,3 +79,19 @@ AWS S3 Storage will be used for storing user-uploaded course material.
 * <b>AI Models:</b>
 OpenAI’s APIs will be used for the creation of quizzes and and any other content we generate for the user  
 
+
+# Anticipated Risks
+
+Below is a general overview of a few potential risks that we may encounter in the development of the StudyInterrupt Chrome Extension. Keep in mind that this list is subject to change throughout the duration of this project as we may encounter new challenges.
+
+## 1. Security and Privacy Risks
+* A challenge we will face is safeguarding user-uploaded content, preferences, progress and other personal data. A data breach can cause mistrust with the user. A solution would be to encrypt all user data and enforce strong authentication protocols.
+* Also, the user data will be sent to a third-party AI API. Unauthorized access to data or API vulnerabilities could lead to breaches.
+
+## 2. User Experience Risks
+* Balancing productive interruptions with user tolerance can be challenging. Frequent or poorly timed interruptions could frustrate users and lead to uninstalls.
+* Providing an easy-to-use but feature-rich interface for uploading files and configuring preferences is difficult. Overcomplicating the UI can alienate the user. Simplicity should be prioritized while maintaining full functionality.
+
+## 3. Technical Risks
+* Using an AI API for quiz generation can present challenges when it comes to accuracy, relevance and quality of generated content. Our limited control over quality of AI-generated output can lead to user dissatisfaction.
+*Real-time monitoring of browser activity for non-productive activity can lead to intensive resource usage. Potentially, this could slow down browser performance and cause crashes. A solution would be to use efficient algorithms and offload AI processing to the backend.
