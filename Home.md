@@ -14,7 +14,7 @@ André - 300215137 - alepa042@uottawa.ca
 
 Luca - 300161017 - lbala022@uottawa.ca
 
-Olivier Guindon - 300236168 - oguin073@uottawa.ca
+Olivier - 300236168 - oguin073@uottawa.ca
 
 <br>
 
