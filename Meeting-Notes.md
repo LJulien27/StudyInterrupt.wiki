@@ -30,3 +30,31 @@
 - Discuss first client meeting
 - Prepare shared Google Sheet document for requirements tracking
 - Next meeting Monday January 27th 2025 at 3pm EST.
+
+
+# January 27st 2025 (Scribe: Luca)
+
+## 1. Plans for this week
+- The first thing we should do realistically are the requirements.
+- We should schedule a meeting with the client to get requirements. However, the client would like to have some visual aids for help with coming up with some requirements.
+- So we can work on the domain model architecture and UI mockups.
+- For the UI mockups, we will start with low fidelity (pen and paper) until we all agree on the something then do more professional digital ones on Figma or other software.
+- We should make an excel sheet to manage our requirements (we decided to just use excel instead of Helix).
+- We will have a few requirements just to get started. We will get more requirements from the client as mentioned above.
+
+## 2. Research
+- We should look into technologies for making chrome extensions.
+- What scripting language to use? Python, Lua?
+- This is something every member in the group will do.
+
+## 3. Assigned Tasks
+- Olivier, Andre - Architecture
+- Liam, Luca - UI Mockups
+- Mykola - Excel sheet with initial requirements
+
+## 4. For next meeting:
+- Compare our models and UI mockups and decide.
+- Schedule a meeting with the client to discuss.
+
+> [!NOTE]
+> We will have a weekly meeting with the TA on Mondays at 4 pm from now on.
