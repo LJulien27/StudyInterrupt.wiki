@@ -100,3 +100,11 @@ Suggestions:
 
 ## 4. Meeting with the TA
 
+
+## 5. Next steps:
+- Prepare for our meeting with the client tomorrow
+- Draft up more client requirements
+- Set up a dummy chrome extension
+- Do more research towards making educated choices for our web hosting service and LLM
+- Assign tasks after the meeting tmr
+
