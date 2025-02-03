@@ -92,7 +92,7 @@ Chrome extension storage API:
 - 10 mb of storage
 - useful for user preferences and specifications
 
-## UI
+## 3. UI
 Liam and Luca went over their proposed UI prototype created over the past week
 Suggestions:
 - Suggested centering the ui element and darkening the rest of page
