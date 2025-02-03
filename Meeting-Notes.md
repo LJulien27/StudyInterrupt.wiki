@@ -58,3 +58,7 @@
 
 > [!NOTE]
 > We will have a weekly meeting with the TA on Mondays at 4 pm from now on.
+
+
+
+# February 3rd 2025 (Scribe: Olivier)
