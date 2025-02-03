@@ -99,7 +99,9 @@ Suggestions:
 - Make the quizzes generate as a modal to show they aren't being stored long term
 
 ## 4. Meeting with the TA
-- TA recommends not using Django for backend, instead using flask or another backend, to avoid SQL
+- TA recommends not using Django for backend, instead using flask, FastAPI or another backend, to avoid SQL
+- Recommends discussing budget
+- Consider cost of interacting with AI
 
 ## 5. Next steps:
 - Prepare for our meeting with the client tomorrow
