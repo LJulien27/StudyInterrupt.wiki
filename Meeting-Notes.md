@@ -81,17 +81,22 @@ Database specifications:
 - Decision to make on storing additional user data and files
 - Idea not store quiz files themselves, instead storing the data to be able to generate the quizzes (questions and answers in text form instead of large files)
 - Suggested monthly database cleaning
+
 Web hosting:
 - Decision to be made on which hosting service depending on desired scale
+
 LLM: 
 - Decision to be made on desired LLM down the road based on processing needs and cost
+
 Chrome extension storage API:
 - 10 mb of storage
 - useful for user preferences and specifications
+
 ## UI
 Liam and Luca went over their proposed UI prototype created over the past week
 Suggestions:
 - Suggested centering the ui element and darkening the rest of page
 - Make the quizzes generate as a modal to show they aren't being stored long term
+
 ## 4. Meeting with the TA
 
