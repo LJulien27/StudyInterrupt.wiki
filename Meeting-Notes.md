@@ -75,23 +75,18 @@ Andre and Olivier went over the proposed architecture for the product
 API and backend:
 * Independent API because chrome web store doesn't provide API support
 * For now, we are going forward with Django
-<br>
 Database specifications:
 * Minimal user data necessary to be stored
 * Decision to make on storing additional user data and files
 * Idea not store quiz files themselves, instead storing the data to be able to generate the quizzes (questions and answers in text form instead of large files)
 * Suggested monthly database cleaning
-<br>
 Web hosting:
 * Decision to be made on which hosting service depending on desired scale
-<br>
 LLM: 
 * Decision to be made on desired LLM down the road based on processing needs and cost
-<br>
 Chrome extension storage API:
 * 10 mb of storage
 * useful for user preferences and specifications
-<br>
 ## UI
 Liam and Luca went over their proposed UI prototype created over the past week
 Suggestions:
