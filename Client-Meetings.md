@@ -1,16 +1,46 @@
 # February 4th 2025, Client Meeting (Scribe: Liam, Olivier)
 
 ## 1. Meeting with the client:
-- Myko went over our current requirements with the client to make sure they're correct
-- Andre showed him our current plan for the architecture and we had discussions over it
-- Luca showed our current mockups and screenshots of what our product could look like for the user
+# Requirements
+Myko went over our current requirements with the client to make sure they're correct
+* Client prioritized the importance of having a complete list of requirements before starting development
+* Client suggested having at least 2-3 requirements assigned to each team member in order to capitalize on the team's size
 
-## 2. Tips from the client:
-- He likes the idea of potentially having Django as our backend but suggests we research it more
+# Architecture
+Andre showed him our current plan for the architecture and we had discussions over it
+* Client emphasized the importance of tool and file selection before diving into the project
+* Client expressed concerns over using Django as a back end, in the event that we don't need strictly structured data through SQL. The client recommended we look at other options that allow for less structured data
+* SQL is transaction oriented with an emphasis on integrity, so when choosing a data base, the client recommended we consider if we need such a strict style of database, suggesting we look at more relaxed options like Firebase
+* Client commented how expensive database or web hosting could be through services like AWS
+* We explained the idea of hosting our product on our own dedicated machine, emphasizing the lower cost with concerns about scalability
+* Most likely we would host our own web server and/or LLM and outsource the database
+* Client expressed the risk of using DeepSeek due to potential political conflicts. Running our own version on an isolated machine might help us pull away from the potential data collection risks
+
+# UI Mockup
+Luca showed our current mockups and screenshots of what our product could look like for the user
+* Client appreciated the option to see session history, suggesting we could display it through a graph or chart to make it more visually appealing
+* Storage concerns over the size of historic data
+* Clarified about being able to unblock previously blocked sites during a session, where hovering over the name of the site in the settings would provide the option to unblock it. Maybe a dedicated button could be more clear?
+
+# Client Comments
+* The client emphasized that they had never seen a product like this
+* Client commented on the broad reach of the focus problem we are trying to address, stating most people fall prey to it
+* Client expressed belief in the benefit of timely (and timed?) interruptions to get users back on track
+* Client explains that they have no real critiques, only suggestions for improvement, stating they like the direction of everything we've presented
+
+# Client Suggestions:
+* Suggested asking for information about the user such as age, employment or field of study, interests, etc.
+* Suggested using this collected data to suggest content, courses, articles or other media based on this information
+* Suggested to create content to evolve long-term with the users
+* Suggested starting broad before specializing the content
+
+## 2. Summary of Tips from the client:
+- The client likes the idea of potentially having Django as our backend but suggests we research it more depending on our database needs
+- The client suggested we consider if we truly need a strict SQl database or if we would rather lean to a more lax NoSQL database
 - Puts a large emphasis on the possible costs of this project, suggests we use free AIs and LLMs and perhaps host the server ourselves
 - Would like an option where the user can see how much time they've spent studying on our product
 
 ## 3. Next steps:
 - Draft up more client requirements
 - Start dummy chrome extension for better visuals of the UI
-- Do more research towards making educated choices for our web hosting service and LLM
+- Do more research towards making educated choices for our web hosting service, LLM and database
