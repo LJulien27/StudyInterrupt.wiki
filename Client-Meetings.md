@@ -1,4 +1,4 @@
-# February 4th 2025, Client Meeting (Scribe: Liam, Olivier)
+# February 4th 2025, Client Meeting (Scribe: Liam and Olivier)
 
 # 1. Meeting with the client:
 ## Requirements
