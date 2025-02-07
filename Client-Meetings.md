@@ -35,12 +35,13 @@ Luca showed our current mockups and screenshots of what our product could look l
 * Suggested starting broad before specializing the content
 
 # 2. Summary of Tips from the client:
-- The client likes the idea of potentially having Django as our backend but suggests we research it more depending on our database needs
-- The client suggested we consider if we truly need a strict SQl database or if we would rather lean to a more lax NoSQL database
-- Puts a large emphasis on the possible costs of this project, suggests we use free AIs and LLMs and perhaps host the server ourselves
-- Would like an option where the user can see how much time they've spent studying on our product
+* The client likes the idea of potentially having Django as our backend but suggests we research it more depending on our database needs
+* The client suggested we consider if we truly need a strict SQl database or if we would rather lean to a more lax NoSQL database
+* Puts a large emphasis on the possible costs of this project, suggests we use free AIs and LLMs and perhaps host the server ourselves
+* Would like an option where the user can see how much time they've spent studying on our product
+* Suggested personalizing content that could grow and evolve with long-term users
 
 # 3. Next steps:
-- Draft up more client requirements
-- Start dummy chrome extension for better visuals of the UI
-- Do more research towards making educated choices for our web hosting service, LLM and database
+* Draft up more client requirements
+* Start dummy chrome extension for better visuals of the UI
+* Do more research towards making educated choices for our web hosting service, LLM and database
