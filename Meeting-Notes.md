@@ -110,4 +110,47 @@ Suggestions:
 - Do more research towards making educated choices for our web hosting service and LLM
 - Assign tasks after the meeting tmr
 
+# February 11th 2025 (Scribe: Andre)
 
+## 1. What to store for sessions
+- Start time
+- Duration
+- Notes
+- Users that took part
+
+## 2. Synced sessions:
+- Can do by link/code but no leaderboard
+- Can have competition. Most right answers wins
+- Can have option to share study sessions with others. Does not need to synced in time
+- Can randomize order of questions as well.
+- We should be able to see other peoples notes about the study session. Questions that you may have missed
+- Might be worth doing this in the fall semester
+
+## 3. User structure in database
+- Id
+- Username
+- Email
+- Password
+- Created_at
+- Configurations
+- Default interval
+- Session length
+
+## 4. Question types
+- Multiple choice
+- Multiple answer
+- associations
+- Fill in the blank
+
+## 5. Features
+- Leetcode will not be part of the quiz system itself, can be a tab we open
+- Create sessions that last forever to do something daily
+- Worldle
+- Use system clock to open interruptions
+- Option to just have notifications but seems less useful
+
+## 6. To do:
+- Create the react project
+- Finish the database structure and start api dev
+- Continue adding requirements
+- No meeting for reading week
