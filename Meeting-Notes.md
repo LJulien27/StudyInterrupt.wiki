@@ -154,3 +154,20 @@ Suggestions:
 - Finish the database structure and start api dev
 - Continue adding requirements
 - No meeting for reading week
+
+# February 24th 2025 (Scribe: Liam)
+
+## 1. Running through our work
+- Andre showed us the functioning of the backend
+- Mykola showed his current code and idea for his Quiz creation page
+- Luca showed current UI mockups
+- Liam showed the beginning of the ReactTs project
+- Olivier showed some dummy extensions
+
+## 2. Talking about how the UI should look
+- Spoke about potential artistic design for the extension
+- In the end we are going to come up with multiple ideas and chose from them
+
+## 3. Deciding our goals
+- Everyone discussed what we want to work on within the next few weeks
+- We are going to start reporting our hours during the week on the project
