@@ -19,3 +19,8 @@ Go into pycharm and select open. then select the "Backend" folder of our project
 
 ### 5. (optional) Run the project.
 In Pycharm simply click on the button and the API will start. you can see the API docs at http://localhost:8000/docs . 
+
+# Running tests
+### 1. Select the api_test.py file
+### 2. Select run with coverage
+### 3. You will then see the test results and a coverage report will appear
