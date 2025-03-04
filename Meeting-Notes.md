@@ -171,3 +171,27 @@ Suggestions:
 ## 3. Deciding our goals
 - Everyone discussed what we want to work on within the next few weeks
 - We are going to start reporting our hours during the week on the project
+
+
+# March 3rd 2025 (Scribe: Luca)
+
+## 1. Running through our work
+- Mykola worked on the quiz creation react app
+- Liam worked on the quiz react app (different question types)
+- Luca worked on re-creating the UI mockups with HTML and CSS styling
+- Olivier did research and experimentation with chrome extensions (see next heading)
+- Andre worked on some backend tests, a lot of debugging
+
+## 2. Chrome extension
+- Olivier set up an API proxy to open a website from a chrome extension
+- Two completely different pages for the pop-up and preferences webpages
+- Web app will be stored inside the extension
+- Limitation: web app must be less than 200 MB if we want people to be able to download it through the chrome extension store
+
+## 3. For this week
+- Everyone will keep working on their part of the project
+- If someone doesn't have enough work, he will help other team members with other areas of the project
+- Setup Jira for agile project management
+
+> [!NOTE]
+> Everyone should install PyCharm (free student version) to be able to run the backend
