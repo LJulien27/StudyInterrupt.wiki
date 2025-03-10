@@ -195,3 +195,26 @@ Suggestions:
 
 > [!NOTE]
 > Everyone should install PyCharm (free student version) to be able to run the backend
+
+# March 10th 2025 (Scribe: Myko)
+
+## 1. Weekly Recap
+- Axios for requests
+- Error Logger for backend
+- asynccontextmanager
+- Olivier has gotten the project hosted on an extension
+- Templates progress made
+- Reached 80% test coverage in backend
+
+## 2. Next steps
+- Olivier: OAuth2 research and implementation
+- Luca: Implementing templates into React w/Andre
+- Liam: Extension UI
+- Andre: Implementing templates into React w/Luca
+- Mykola: HTTP method implementations
+
+## 3. Jira
+- Everyone should add their backlog to Jira
+
+> [!NOTE]
+> MongoDB compass is very useful for viewing the database's content
