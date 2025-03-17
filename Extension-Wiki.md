@@ -27,3 +27,19 @@ Pressing the button inside the popup will load the web app into a new tab.
 # Errors:
 You can see errors by clicking the _Errors_ button in the same location as the _Details_ and _Remove_ buttons at _chrome://extensions/_
 This button only appears after errors are found during execution.
+
+
+# Liam's page
+# Setup:
+## Step 1: Build the react project: "npm run build"
+Because the extension related files are contained in _/public_, the react project build will contain all the necessary files for the extension
+## Step 2: Turn on chrome developer mode
+Go to _chrome://extensions/_ and toggle _Developer mode_ in the top right corner
+## Step 3: Load unpacked extension
+Click on the newly appearing _Load unpacked_ button in the top left of the page
+Select the _/web-extension/dist folder containing the built react project
+## Step 4: Verify the extension
+The extension should appear as the top entry under _All Extensions_ at the center of the page.
+Clicking on _Details_ shows specific extension permissions
+Clicking on _Remove_ will remove the extension from your browser
+Toggling the toggle on the bottom right corner of the extension will disable/enable it
