@@ -218,3 +218,21 @@ Suggestions:
 
 > [!NOTE]
 > MongoDB compass is very useful for viewing the database's content
+
+
+# March 17th 2025 (Scribe: Olivier):
+## 1. Weekly recap:
+- Bugs with HTML templates when put into the react app
+- Progress on OAuth 2.0
+- HTTP implementations
+
+## 2. Tasks for the week:
+- Myko: Working on the presentation
+- Andre: Finishing the quiz pages
+- Olivier: Implementing OAuth 2.0 then working on sessions
+- Liam: Implement extension interruption
+- Luka: Migrating the HTML templates to the react apps (fixing bugs)
+
+## 3. Future Plans:
+- Add a username for users (and a friend code) and allow the user to easily change their name through the page or popup
+- Add a "Sessions" page and session functionality
