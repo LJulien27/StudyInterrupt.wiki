@@ -13,6 +13,7 @@ Select the _/frontend/build_ folder containing the built react project
 ## Step 4: Verify the extension
 The extension should appear as the top entry under _All Extensions_ at the center of the page.
 Clicking on _Details_ shows specific extension permissions
+Clicking on _Remove_ will remove the extension from your browser
 Toggling the toggle on the bottom right corner of the extension will disable/enable it
 
 # Using the extension
@@ -22,3 +23,7 @@ The extension will either be visible at the top right corner of your chrome brow
 Clicking on the extension's icon will open the popup in the top right corner of the screen.
 ## Step 3: Access the web app
 Pressing the button inside the popup will load the web app into a new tab.
+
+# Errors:
+You can see errors by clicking the _Errors_ button in the same location as the _Details_ and _Remove_ buttons at _chrome://extensions/_
+This button only appears after errors are found during execution.
