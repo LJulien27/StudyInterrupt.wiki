@@ -22,3 +22,12 @@ storing files in cookies?
 - For LLMs, each chat gets a thread that has expiry date, you can choose to store it longer (retrieving the sent files however is a pain)
 - Without needing to retrieve the file after, we wouldn’t need to cache the file and could stick with the thread to the llm alone
 - Set maximum parameters (file size and format)
+
+# March 17th (Scribe: Luca):
+Below is all the information communicated to us by the TA for the presentation:
+- presentation is online (not in-person)
+- it's mainly for the professor
+- it's better to have a powerpoint so it looks professional
+- the presentation should be like we're pretending to be a company selling our product
+- you can go back and forth between the powerpoint and demoing the application
+- make sure to also tidy up the github repo as TAs will be going over the code and wiki for grading 
