@@ -236,3 +236,6 @@ Suggestions:
 ## 3. Future Plans:
 - Add a username for users (and a friend code) and allow the user to easily change their name through the page or popup
 - Add a "Sessions" page and session functionality
+
+> [!NOTE]
+> We will have a weekly meeting with the TA on Mondays at 3 pm from now on.
