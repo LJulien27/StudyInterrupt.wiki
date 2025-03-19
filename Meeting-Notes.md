@@ -238,4 +238,4 @@ Suggestions:
 - Add a "Sessions" page and session functionality
 
 > [!NOTE]
-> We will have a weekly meeting with the TA on Mondays at 3 pm from now on.
+> We will have a weekly meeting with the TA on Mondays at 3 pm from now on, instead of 4 pm.
