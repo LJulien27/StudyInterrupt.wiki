@@ -64,20 +64,18 @@ The StudyInterrupt Chrome Extension will be built using modern web technologies 
 * Frameworks/Libraries: We plan on using React.js to create an appealing UI for our customers.
 ### Backend Development:
 * Languages: Python (for AI/ML integration) Python is particularly well-suited for natural language processing (NLP) and AI tasks which we will be integrating into our extension
-* Frameworks: Flask or django for backend services
+* Framework: Fast-API
 ### Browser APIs:
-Chrome’s extension APIs will be used for managing permissions, handling browser events, injecting scripts, and accessing local storage.
+Chrome’s extension APIs will be used for managing permissions, handling browser events, injecting scripts, authentication and accessing local storage.
 
 ## Hosting and Infrastructure
 To support the extension and backend functionality, the following services will be used:
 * <b>Chrome Web Store:</b>
 The extension itself will be packaged and published on the Chrome Web Store for distribution. This platform will handle installation and automatic updates.
 * <b>Database:</b>
-MySQL will be used for storing user accounts, structured user preferences, progress data, and task history.
-* <b>File Storage:</b>
-AWS S3 Storage will be used for storing user-uploaded course material.
+MongoDb will be used for storing user accounts, quizzes, sessions, and more.
 * <b>AI Models:</b>
-OpenAI’s APIs will be used for the creation of quizzes and and any other content we generate for the user  
+LLM APIs will be used for the creation of quizzes and and any other content we generate for the user  
 
 
 # Anticipated Risks
