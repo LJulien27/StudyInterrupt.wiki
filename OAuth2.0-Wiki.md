@@ -1,0 +1,2 @@
+# State of OAuth:
+As of now, OAuth2.0 is not yet implemented inside our web extension. The folder named "oauth2.0" contains a test build that validates the functionality of OAuth and allows test users to log in with their google account. The user authentication setup, tokens (API and OAuth), test users and all other relevant elements/details can be found on the google cloud under our study break gmail address.
