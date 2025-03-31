@@ -1,5 +1,3 @@
-# February 3rd:
-
 # February 27th (Scribe: Olivier):
 TA Instructions:
 - use jira to work in agile format
