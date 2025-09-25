@@ -242,24 +242,24 @@ Suggestions:
 
 # September 12th 2025 (Scribe: Luca):
 ## New Semester Update
-Drop the AI stuff to focus on QA for the QA Presentation that is due mid October.
+- Drop the AI stuff to focus on QA for the QA Presentation that is due mid October.
 
 ## 1. Database
-Set up the database better
-Database table for accounts
+- Set up the database better
+- Database table for accounts
 
 ## 2. User Account Creation
-Be able to actually create accounts
-Make a page for actually creating your account, customizing your profile.
+- Be able to actually create accounts
+- Make a page for actually creating your account, customizing your profile.
 
 ## 3. Authentication
-We are going to add oauth to the app. It’s basically authenticating through Google.
-We will let Google do the Authentication and handle the token for us.
-Olivier will work on authentication
+- We are going to add oauth to the app. It’s basically authenticating through Google.
+- We will let Google do the Authentication and handle the token for us.
+- Olivier will work on authentication
 
 ## 4. Frontend
-Create more front end pages
-We don’t have an error page so we will need to make one
-We will work on unifying the css
+- Create more front end pages
+- We don’t have an error page so we will need to make one
+- We will work on unifying the css
 
 
