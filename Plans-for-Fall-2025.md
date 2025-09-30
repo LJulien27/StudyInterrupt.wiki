@@ -2,19 +2,18 @@
 
 ## 1. Completing the Foundation of the App
 - **Authentication**
-  - Implement secure login and registration
+  - Implement secure login and registration through OAuth
   - Add password reset and account recovery
-  - Consider OAuth (Google, GitHub, etc.) for convenience
-  - Ensure role-based access control (if needed)
+  - Ensure Screen Name and Profile Picture customization
+  - Ensure role-based access control
 
 ---
 
 ## 2. Social Features
 - **Collaborative Sessions**
-  - Real-time interaction between users
   - Session creation, joining, and leaving
   - Shared content editing / contributions
-  - Notifications or activity updates
+  - Shared interruptions
 
 ---
 
@@ -25,19 +24,17 @@
 - **End-to-End (E2E) Tests**
   - Simulate real user workflows
   - Validate authentication, collaboration, and deployment readiness
-- **Continuous Integration**
-  - Automated testing on PRs
-  - Code coverage tracking
+- **Code coverage tracking**
 
 ---
 
 ## 4. Deployment
-- **Environment Setup**
-  - Staging vs. production environments
-  - Infrastructure as code (if applicable)
-- **CI/CD Pipeline**
-  - Automated builds and deployments
-  - Rollback strategy for failed releases
-- **Monitoring**
-  - Logs and metrics
-  - Error tracking and alerting
+- **Chrome Web Store**
+  - Package and publish extension
+  - Maintain versioning and release notes
+- **Database (MongoDB Atlas)**
+  - Host production cluster
+  - Secure access and credentials
+- **Backend Integration**
+  - Deploy API to cloud service
+  - Enforce HTTPS and API keys
