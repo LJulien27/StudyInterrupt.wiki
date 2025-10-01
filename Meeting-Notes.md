@@ -262,4 +262,14 @@ Suggestions:
 - We don’t have an error page so we will need to make one
 - We will work on unifying the css
 
+# September 25th 2025 (Scribe: Liam):
+## 1. OAuth
+- Complete the OAuth implementation
+- Olivier will be responsible for authentication with Google (OAuth flow and token handling)
+
+## 2. Sessions
+- Add quizzes into a quiz bank for the sessions
+- Allow editing of the interrupt length
+- Provide an option to choose the order of the quizzes
+- Enable generation of a shareable link that can be sent to friends
 
