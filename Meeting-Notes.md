@@ -273,3 +273,15 @@ Suggestions:
 - Provide an option to choose the order of the quizzes
 - Enable generation of a shareable link that can be sent to friends
 
+# October 6th (Scribe Andre)
+- We decided to have a + button to add interrupts to a session, basically make a queue where we can add quizzes and other interrupts. We can have a loop and the option to randomize the order
+- Myko creating biweekly meetings with Kalala, thursday at 2
+- Olivier should be done oAuth by the end of today, will add our emails. Meeting on Thursday
+- Haven’t selected a date yet for QA presentation
+- Andre will deal with test coverage 
+- Luca can do end to end testing. Luca and Andre try and figure out testing
+- Have to start thinking about hosting it so we can test doing sessions together
+- Andre was sick last week but will keep working on the session with other users feature
+- We will have to grind during reading week
+
+
