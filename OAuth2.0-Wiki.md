@@ -1,2 +1,5 @@
-# State of OAuth:
-As of now, OAuth2.0 is not yet implemented inside our web extension. The folder named "oauth2.0" contains a test build that validates the functionality of OAuth and allows test users to log in with their google account. The user authentication setup, tokens (API and OAuth), test users and all other relevant elements/details can be found on the google cloud under our study break gmail address.
+# How our app handles user accounts:
+We use google OAuth2.0 to authenticate users using their existing google accounts without having to retain important user information such as their email. When the user logs into our web app with their google account, we receive an authentication key from google, store locally on the user's browser, to temporarily remember the user. Our backend only need to store the user's unique google identifier (often called _sub_ identifier) to identifier each unique google user without keeping track of google emails or passwords. 
+
+# How to become a test user:
+The desired google email must be added to our google cloud (managed by the study break email address) for the extension as a test user to be able to log-in to our application using a google account.
