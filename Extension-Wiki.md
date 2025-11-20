@@ -3,8 +3,10 @@
 The files required for the extension can be found under _/frontend/public_ and are namely _manifest.json_ (which the old version can be temporarily found in _frontend/public/deprecated_), _popup.html_ (loads the popup page), _popup.js_ (popup scripts) and _background.js_ (background script). Without these pieces, the extension won't unpack/load properly.
 
 # Setup:
+## Step 0: Install Dependencies
+You'll need to run the command _npm install_ the first time you try and build the extension. This command should be run from inside the _/frontend_ folder.
 ## Step 1: Build the react project
-Because the extension related files are contained in _/frontend/public_ or the at the bottom of the _/frontend_ directory, the react project build will contain all the necessary files for the extension. Use the command _npm run build_ to build the react project.
+Because the extension related files are contained in _/frontend/public_ or the at the bottom of the _/frontend_ directory, the react project build will contain all the necessary files for the extension. Use the command _npm run build_ to build the react project. This command should be run from inside the _/frontend_ folder.
 ## Step 2: Turn on chrome developer mode
 Go to _chrome://extensions/_ and toggle _Developer mode_ in the top right corner.
 ## Step 3: Load unpacked extension
