@@ -4,7 +4,7 @@ To run the playwright tests, you cannot use the hosted version of the app. Inste
 
 The main reason for this is that the hosted version of the app uses Google OAuth for authentication. Google OAuth cannot be used inside any automated browser like Playwright.
 
-Follow these steps to run the app locally:
+Follow these steps to run the app locally and run the playwright tests:
 
 ## Set up the environment
 
@@ -19,7 +19,7 @@ docker run -d -p 27017:27017 --name mongodb -d mongo
 ```
 
 3. Open `Backend` directory in Pycharm and create a run configuration similar to the one below
-<img width="868" height="701" alt="pycharm-run-configuration" src="https://github.com/user-attachments/assets/2bb46a48-8e4e-4879-a48b-a1a97e5d4438" />
+<img alt="pycharm-run-configuration" src="https://github.com/user-attachments/assets/2bb46a48-8e4e-4879-a48b-a1a97e5d4438" />
 
 4. Install dependencies
 ```bash
@@ -48,10 +48,10 @@ npx playwright install chromium firefox
 4. Click on "Try  it out!" button in top right.
 
 5. Replace `username`, `email`, `password` and `google_id` fields with the values from the screenshot below for example.
-<img width="1437" alt="create-user-1" src="https://github.com/user-attachments/assets/348bcaec-0648-4ce1-b596-79ffd53b0f66" />
+<img alt="create-user-1" src="https://github.com/user-attachments/assets/348bcaec-0648-4ce1-b596-79ffd53b0f66" />
 
 6. Copy the `_id` string from the response body (see screenshot).
-<img width="1434" height="480" alt="create-user-2" src="https://github.com/user-attachments/assets/69ffa73e-5b59-4e4a-8889-aadb1c647569" />
+<img alt="create-user-2" src="https://github.com/user-attachments/assets/69ffa73e-5b59-4e4a-8889-aadb1c647569" />
 
 7. Hardcode the `_id` you copied at step 6 in the following locations:
 - the value of `DEV_USER_ID` on line 21 in file `frontend/src/components/Quiz.tsx`
