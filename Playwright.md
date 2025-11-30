@@ -50,7 +50,7 @@ npx playwright install chromium firefox
 5. Replace `username`, `email`, `password` and `google_id` fields with the values from the screenshot below for example.
 <img alt="create-user-1" src="https://github.com/user-attachments/assets/348bcaec-0648-4ce1-b596-79ffd53b0f66" />
 
-6. Copy the `_id` string from the response body (see screenshot).
+6. Copy the `_id` string from the response body.
 <img alt="create-user-2" src="https://github.com/user-attachments/assets/69ffa73e-5b59-4e4a-8889-aadb1c647569" />
 
 7. Hardcode the `_id` you copied at step 6 in the following locations:
