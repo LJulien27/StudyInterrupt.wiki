@@ -48,3 +48,6 @@ Luca showed our current mockups and screenshots of what our product could look l
 
 
 # September 30th 2025, Client Meeting (Scribe: Olivier)
+
+## 1. Summary and Plans
+We started the meeting by going over our project and the progress we had made during the first capstone term. The progress can be found outlines in . We then went over future plans
