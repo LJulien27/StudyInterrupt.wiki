@@ -2,8 +2,7 @@
 
 ## 1. Completing the Foundation of the App
 - **Authentication**
-  - Implement secure login and registration through OAuth
-  - Add password reset and account recovery
+  - Implement secure login and registration through OAuth, letting users register with google
   - Ensure Screen Name and Profile Picture customization
   - Ensure role-based access control
 
