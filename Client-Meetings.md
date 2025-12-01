@@ -50,4 +50,7 @@ Luca showed our current mockups and screenshots of what our product could look l
 # September 30th 2025, Client Meeting (Scribe: Olivier)
 
 ## 1. Summary and Plans
-We started the meeting by going over our project and the progress we had made during the first capstone term. The progress can be found outlines in . We then went over future plans
+We started the meeting by going over our project and the progress we had made during the first capstone term. We discussed how we had many pieces of the product developped, but that each piece was independent and had to be properly connected to the rest of the pieces. Below are the pieces in question:
+* Backend: Independent, needs to be run locally. TODO: Connect the backend to the frontent. Host the backend before the final release.
+* Frontend: Independent, 
+We then went over future plans
