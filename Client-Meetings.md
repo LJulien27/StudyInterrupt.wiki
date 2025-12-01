@@ -1,7 +1,7 @@
 # February 4th 2025, Client Meeting (Scribe: Liam and Olivier)
 
-# 1. Meeting with the client:
-## Requirements
+## 1. Meeting with the client:
+### Requirements
 Myko went over our current requirements with the client to make sure they're correct
 * Client prioritized the importance of having a complete list of requirements before starting development
 * Client suggested having at least 2-3 requirements assigned to each team member in order to capitalize on the team's size
