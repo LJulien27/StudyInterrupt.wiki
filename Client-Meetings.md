@@ -49,8 +49,11 @@ Luca showed our current mockups and screenshots of what our product could look l
 
 # September 30th 2025, Client Meeting (Scribe: Olivier)
 
-## 1. Summary and Plans
-We started the meeting by going over our project and the progress we had made during the first capstone term. We discussed how we had many pieces of the product developped, but that each piece was independent and had to be properly connected to the rest of the pieces. Below are the pieces in question:
+## 1. Summary of last term
+We started the meeting by going over our project and the progress we had made during the first capstone term. We discussed how we had many pieces of the product developed, but that each piece was independent and had to be properly connected to the rest of the pieces. Below are the pieces in question:
 * Backend: Independent, needs to be run locally. TODO: Connect the backend to the frontent. Host the backend before the final release.
-* Frontend: Independent, 
-We then went over future plans
+* Frontend/Webapp: Minimally connected to the chrome extension (accessible from extension popup), independent from the backend. TODO: Fully connect with backend and chrome extension. Synch with extension's authentication.
+* Chrome Extension: Minimally connected to the frontend. No user authentication. TODO: Connect with the webapp/frontend. Implement user authentication
+* User Authentication (OAUTH2.0): Stored on separate branch. TODO: Add authentication to chrome extension/webapp and synch the authentication with the backend.
+## Plans for this term
+We then went over our plans for this term (as outlined in more detailed in the "Plans for fall 2025" wiki page.)
