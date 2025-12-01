@@ -45,3 +45,6 @@ Luca showed our current mockups and screenshots of what our product could look l
 * Draft up more client requirements
 * Start dummy chrome extension for better visuals of the UI
 * Do more research towards making educated choices for our web hosting service, LLM and database
+
+
+# September 30th 2025, Client Meeting (Scribe: Olivier)
