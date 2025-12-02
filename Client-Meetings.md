@@ -55,5 +55,16 @@ We started the meeting by going over our project and the progress we had made du
 * Frontend/Webapp: Minimally connected to the chrome extension (accessible from extension popup), independent from the backend. TODO: Fully connect with backend and chrome extension. Synch with extension's authentication.
 * Chrome Extension: Minimally connected to the frontend. No user authentication. TODO: Connect with the webapp/frontend. Implement user authentication
 * User Authentication (OAUTH2.0): Stored on separate branch. TODO: Add authentication to chrome extension/webapp and synch the authentication with the backend.
-## Plans for this term
-We then went over our plans for this term (as outlined in more detailed in the "Plans for fall 2025" wiki page.)
+
+## 2. Plans for this term
+We then went over our plans for this term (as outlined in more detailed in the "Plans for fall 2025" wiki page.) Notably, else than keeping the various tasks outlined above in the summary of last term, we decided to put an important focus on testing and quality assurance for this term. We have a QA presentation in late October and hope to have plenty of test cases by then (which include E2E test, unit tests, component tests, etc.) Finally, we informed the client that we have decided to reduce the scope of the project to meet more realistic expectations by scrapping, at least for this term, the planned AI implementation. We've decided to move away from AI generated quizzes because of its complexity and time commitment. We deemed the feature was too ambitious for our current deadline with all we felt we still had left to do. The client approved of our decision. They expressed that they thought it was a good idea to instead take the time to ensure a better quality product overall. According to the client, a quality base for a project with room for future improvements would decrease the chances that the project is abandoned after the end of this last capstone term.
+
+## 3. TODO
+* The client requested a new invitation to the github, as their invitation expired. The invitation has been sent.
+
+# October 23rd 2025, Client Meeting (Canceled)
+The meeting was cancelled last minute due to unforeseen circumstances on the client's side.
+
+# November 6th 2025, Client Meeting (Scribe: Olivier)
+## QA presentation
+We informed our client of how our QA presentation went. The meeting planned for October 23rd (before our presentation the 27th) had to be cancelled due to unforeseen circumstances on the client side, so we ran the client through what we had done for the presentation.
