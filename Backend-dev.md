@@ -1,4 +1,4 @@
-# Environment Setup
+# Environment Setup (for running the project locally, this is no longer needed now that the project is hosted)
 
 ## This page will allow you to easily setup your environment to code the python backend of StudyInterrupt
 
