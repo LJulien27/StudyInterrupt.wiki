@@ -284,4 +284,6 @@ Suggestions:
 - Andre was sick last week but will keep working on the session with other users feature
 - We will have to grind during reading week
 
+# October 20th (Scribe Olivier)
+
 
