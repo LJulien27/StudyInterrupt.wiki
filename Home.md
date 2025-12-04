@@ -27,17 +27,15 @@ Kalonji Kalala - hkalonji@uottawa.ca
 
 <br>
 
-# StudyBreak (Formerly StudyInterrupt)
-
-> **A Capstone Project by Group 24** > *Redefining digital study habits through social accountability and active interruption.*
-
 ## 📖 Project Overview
 **StudyBreak** is a browser extension designed to transform digital distractions into active learning opportunities. Instead of passively blocking websites, StudyBreak monitors browsing activity and interrupts non-productive tasks (like social media or video streaming) at user-defined intervals.
 
 **The Core Concept:**
 To resume their activity, users must complete a quick study task. Unlike generic blockers, StudyBreak puts you in control of your learning through **User-Driven Content**. Users create and submit their own quizzes, allowing them to tailor the interruptions specifically to their current coursework or exam material.
 
-### 🚀 Key Features
+---
+
+## 🚀 Key Features
 * **Proactive Monitoring:** Automatically detects non-productive URLs and initiates a study break.
 * **User-Generated Quizzes:** Users input their own questions and answers, ensuring the material is relevant to their actual exams.
 * **Shared Study Sessions:** Join the same study session as friends to sync interruptions. When one person gets interrupted, the group gets interrupted.
@@ -46,30 +44,51 @@ To resume their activity, users must complete a quick study task. Unlike generic
 
 ---
 
-## 🛠️ Project Status & Final Achievements
-**Current State:** Completed / Deployed
-**Version:** 1.0
+## 💻 Technical Architecture
+**StudyBreak** utilizes a modern full-stack architecture hosted in the cloud, separating the frontend extension from the backend logic.
 
-We have successfully delivered a functional Chrome Extension that integrates a Python backend with a React frontend. The final build includes:
-1.  **Fully functional Manifest V3 Extension** capable of injecting content scripts into web pages.
-2.  **WebSocket Integration** for real-time synchronization of study sessions between multiple users.
-3.  **Database Management** for storing user profiles, quiz banks, and leaderboard stats.
-4.  **Authentication System** allowing users to log in, create groups, and save progress.
+| Component | Technology | Description |
+| :--- | :--- | :--- |
+| **Frontend** | **React + TypeScript (ReactTS)** | The browser extension UI, popup, and interruption overlays are built with React for a responsive, interactive user experience. |
+| **Backend** | **Python** | A robust Python API handles user authentication, session synchronization, and quiz logic. |
+| **Database** | **MongoDB** | A NoSQL database used to store flexible data structures for user profiles, quizzes, and session logs. |
+| **Infrastructure** | **Docker** | Used to containerize the database and backend services for consistent development and deployment environments. |
 
 ---
 
-## 👥 Team Contributions & Time Spent
-| Member Name | Role / Primary Contribution | Estimated Hours |
-| :--- | :--- | :--- |
-| **[Member 1 Name]** | Backend API, Database Architecture, WebSocket logic | 50h |
-| **[Member 2 Name]** | Frontend React UI, Chrome Extension Manifest V3 integration | 45h |
-| **[Member 3 Name]** | Gamification logic, Leaderboard design, QA Testing | 40h |
-| **[Member 4 Name]** | Project Management, Documentation, Presentation Design | 35h |
+## 🛠️ Environment Setup (Running Locally)
+*Note: The project is currently hosted live. The following steps are only required if you wish to run the backend locally for development.*
+
+### 1. Backend Environment Setup
+To code or run the Python backend locally:
+
+**Step 1: Download and Install PyCharm**
+* We recommend the Professional version (free for students).
+* Download here: [JetBrains PyCharm](https://www.jetbrains.com/pycharm/download/?section=windows)
+
+**Step 2: Download and Install Docker Desktop**
+* Required for running the database.
+* Download here: [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+**Step 3: Open the Project**
+* Open PyCharm and select **Open**.
+* Select the **"Backend"** folder of the repository.
+
+**Step 4: Run the API**
+* In PyCharm, simply click the **Run** button.
+* The API will start locally. You can view the API documentation at:
+  `http://localhost:8000/docs`
+
+### 2. Running Tests
+To ensure backend stability:
+1. Select the `api_test.py` file in PyCharm.
+2. Select **Run with Coverage**.
+3. You will see the test results and a coverage report appear in the IDE.
 
 ---
 
 ## 🔄 Updates from Original Proposal
-The project evolved significantly during the development lifecycle. The most notable deviation from our initial proposal was the **removal of AI generation**.
+The project evolved significantly during the development lifecycle.
 
 ### 1. Pivot from AI to User-Generated Content
 * **Original Plan:** We intended to use AI to automatically generate quiz questions based on page content.
@@ -83,45 +102,14 @@ The project evolved significantly during the development lifecycle. The most not
 
 ---
 
-## ⛰️ Challenges & Lessons Learned
+## 👥 Team Contributions
 
-### Technical Challenges
-* **Manifest V3 Restrictions:** migrating from V2 to V3 presented challenges with background scripts and persistent states. We resolved this by optimizing our service workers and storage permissions.
-* **Real-Time Synchronization:** Syncing the "interruption" event across different clients for shared sessions was complex. We utilized WebSockets to ensure that when a timer hits zero, all connected clients receive the interruption signal simultaneously.
+| Member Name | Role / Primary Contribution |
+| :--- | :--- |
+| **[Name 1]** | Backend Architecture & API (Python) |
+| **[Name 2]** | Frontend Development (ReactTS) & Extension Logic |
+| **[Name 3]** | Database Management (MongoDB) & Gamification Logic |
+| **[Name 4]** | UI/UX Design & Project Management |
 
-### Project Management Lessons
-* **Scope Management:** We learned the importance of "failing fast." Abandoning the AI feature early allowed us to focus our resources on polishing the Social features, which resulted in a more cohesive final product.
-* **Integration Testing:** Connecting the React frontend (running inside a browser extension environment) to our Python backend revealed CORS and permission issues that we had to debug extensively.
-
----
-
-## 📚 Documentation & Links
-* **[Software Requirements Specification (SRS)](link_to_doc)**
-* **[Design Document (SDD)](link_to_doc)**
-* **[User Manual](link_to_doc)**
-* **[Final Presentation Slides](link_to_slides)**
-
----
-
-## ⚙️ Deployment & Installation
-*Note: As this is a developer build, it must be installed in "Developer Mode".*
-
-1.  **Clone the Repository:**
-    ```bash
-    git clone [https://github.com/LJulien27/StudyInterrupt.git](https://github.com/LJulien27/StudyInterrupt.git)
-    ```
-2.  **Backend Setup:**
-    * Navigate to the `/server` directory.
-    * Install dependencies: `pip install -r requirements.txt`
-    * Run the server: `python app.py`
-3.  **Extension Setup:**
-    * Open Chrome and navigate to `chrome://extensions/`.
-    * Toggle **Developer Mode** (top right).
-    * Click **Load Unpacked**.
-    * Select the `build` folder from the cloned repository.
-
----
-
-### 📧 Contact / Handover
-For future maintenance or inquiries regarding this project, please contact:
-**mfore048@uottawa.ca**
+### 📧 Contact
+For further inquiry, please email: **mfore048@uottawa.ca**
