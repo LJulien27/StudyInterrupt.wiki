@@ -91,4 +91,4 @@ The project evolved significantly during the development lifecycle.
 | **Mykola** | Gamification Algorithm & Leaderboard Frontend | 75h |
 | **Liam** | Frontend Development (ReactTS) & UI/UX Design | 45h |
 | **Olivier** | OAuth & Extension Logic | 50h |
-| **Lucas** | Frontend Development (ReactTS) & QA Testing | 45h |
+| **Luca** | Frontend Development (ReactTS) & QA Testing | 45h |
