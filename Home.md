@@ -88,7 +88,7 @@ The project evolved significantly during the development lifecycle.
 | Member Name | Role / Primary Contribution | Estimated Hours |
 | :--- | :--- | :--- |
 | **Andre** | Backend Architecture, Database Management (MongoDB) & API (Python) | 80h |
-| **Mykola** | Gamification Algorithm, Leaderboard Frontend | 75h |
+| **Mykola** | Gamification Algorithm & Leaderboard Frontend | 75h |
 | **Liam** | Frontend Development (ReactTS) & UI/UX Design | 45h |
 | **Olivier** | OAuth & Extension Logic | 50h |
 | **Lucas** | Frontend Development (ReactTS) & QA Testing | 45h |
