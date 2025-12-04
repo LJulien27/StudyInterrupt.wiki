@@ -83,14 +83,12 @@ The project evolved significantly during the development lifecycle.
 
 ---
 
-## 👥 Team Contributions
+## 👥 Team Contributions & Time Spent
 
-| Member Name | Role / Primary Contribution |
-| :--- | :--- |
-| **[Name 1]** | Backend Architecture & API (Python) |
-| **[Name 2]** | Frontend Development (ReactTS) & Extension Logic |
-| **[Name 3]** | Database Management (MongoDB) & Gamification Logic |
-| **[Name 4]** | UI/UX Design & Project Management |
-
-### 📧 Contact
-For further inquiry, please email: **mfore048@uottawa.ca**
+| Member Name | Role / Primary Contribution | Estimated Hours |
+| :--- | :--- | :--- |
+| **Andre** | Backend Architecture, Database Management (MongoDB) & API (Python) | 80h |
+| **Mykola** | Gamification Algorithm, Leaderboard Frontend | 75h |
+| **Liam** | Frontend Development (ReactTS) | 45h |
+| **Olivier** | OAuth & Extension Logic | 50h |
+| **Lucas** | Frontend Development (ReactTS) & QA Testing | 45h |
