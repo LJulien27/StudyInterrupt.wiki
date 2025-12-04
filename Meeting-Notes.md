@@ -273,7 +273,7 @@ Suggestions:
 - Provide an option to choose the order of the quizzes
 - Enable generation of a shareable link that can be sent to friends
 
-# October 6th (Scribe Andre)
+# October 6th 2025 (Scribe Andre)
 - We decided to have a + button to add interrupts to a session, basically make a queue where we can add quizzes and other interrupts. We can have a loop and the option to randomize the order
 - Myko creating biweekly meetings with Kalala, thursday at 2
 - Olivier should be done oAuth by the end of today, will add our emails. Meeting on Thursday
@@ -284,6 +284,76 @@ Suggestions:
 - Andre was sick last week but will keep working on the session with other users feature
 - We will have to grind during reading week
 
-# October 20th (Scribe Olivier)
+# October 20th 2025 (Scribe Olivier)
+
+## 1. QA Presentation Logistics
+- Defined the structure of the presentation and assigned slides to everyone.
+- **Mykola:** Introduction, Project Overview, and Requirements.
+- **Olivier:** Architecture decisions and the OAuth implementation.
+- **Andre:** Backend testing, unit test coverage reports, and CI/CD pipeline.
+- **Luca & Liam:** Frontend testing (Playwright) & UI/UX choices.
+
+## 2. Testing Strategy for the Demo
+- We need to make sure the "Happy Path" is 100% bug-free for the live demonstration.
+- Andre is running the final backend coverage report using PyTest (aiming to show >80% coverage).
+- Luca is finalizing the End-to-End (E2E) test scripts to record for the presentation.
+
+## 3. Action Items
+- **Code Freeze:** No new features committed until after the presentation to avoid breaking the build.
+- **Practice Run:** We will do a full rehearsal of the presentation this week.
+- **Hosting:** Ensure the hosted version is stable and the database is cleaned up before the demo.
+
+# November 3rd 2025 (Scribe Luca)
+
+## 1. Frontend Cleanup
+- Decided to prune the project by removing several unused HTML templates and "Work in Progress" pages that are no longer in the scope.
+- We want the extension to look polished for the final submission, so we are hiding/deleting anything that isn't fully functional.
+
+## 2. OAuth Debugging
+- OAuth is **still not functioning correctly**.
+- The redirect from Google is failing to pass the token back to the extension context properly.
+- Olivier will spend the next few days isolating the issue (likely a `manifest.json` permission or a redirect URI mismatch).
+
+## 3. Competition Architecture
+- Discussed how to structure the backend logic for "Competitions."
+- Decided that a "Competition" is essentially a "Session" but with a scoring system attached.
+
+## 4. Next Steps
+- **Priority #1:** Fix OAuth. We cannot launch without login.
+- **Priority #2:** Clean up the frontend codebase.
+
+# November 17th 2025 (Scribe Liam)
+
+## 1. Authentication Updates
+- The core OAuth login flow is finally fixed. We can successfully authenticate with Google.
+- But, we are facing persistence issues. Users are being appearing as logged out when in the web app.
+- Andre will help out fixing this problem
+
+## 2. Expanding Interruption Content
+- Mykola and Andre are deep into the Session logic.
+- We are adding support for two new interruption types:
+    - **Articles:** Embedding a short reading task.
+    - **Videos:** Embedding a YouTube video that must be watched to completion.
+
+## 3. Final Presentation Prep
+- Briefly discussed the upcoming Final Presentation.
+- We need to ensure the demo shows all three interruption types (Quiz, Video, Article) working seamlessly.
+
+# November 24th 2025 (Scribe Andre)
+
+## 1. Final Code Freeze
+- We have merged the last few pull requests.
+- We focused on polishing the UI and ensuring no critical bugs exist in the "Happy Path."
+
+## 2. Final Presentation Roles
+- We finalized the structure of our presentation and assigned the speaking roles:
+    - **Liam:** General Overview (Problem, Solution, and Market).
+    - **Mykola:** The Technical Demonstration (Walking through the extension).
+    - **Andre:** Lessons Learned (Technical challenges and Project Management reflections).
+
+## 3. Session Logic & Next Steps
+- The "Session" logic (synchronizing users) is 95% complete.
+- We have a few final edge cases to handle regarding user disconnection.
+- **Immediate Goal:** Finish the session logic by tonight so Mykola can record the final video demonstration without glitches.
 
 
