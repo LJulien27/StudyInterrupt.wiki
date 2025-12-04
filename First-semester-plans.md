@@ -1,3 +1,5 @@
+# Here is the original homepage we had in first semester with our original goals and progession
+
 # Objectives for the project:
 
 For this project, there are various categories of objectives we have in mind, be it within our team or for the interest of the client.
