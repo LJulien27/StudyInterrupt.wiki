@@ -56,34 +56,15 @@ To resume their activity, users must complete a quick study task. Unlike generic
 
 ---
 
-## 🛠️ Environment Setup (Running Locally)
-*Note: The project is currently hosted live. The following steps are only required if you wish to run the backend locally for development.*
+## ⛰️ Challenges Encountered and Resolved
 
-### 1. Backend Environment Setup
-To code or run the Python backend locally:
+### 1. Educational Relevance
+**The Challenge:** Our initial approach relied on AI to generate quiz questions automatically. We found that these AI-generated questions were often generic or irrelevant to the user's specific course material, which reduced the educational value of the interruption.
+**The Resolution:** We implemented a "User-Submitted" model. By requiring users to input their own questions, we ensured the content is 100% relevant to their upcoming exams and added an active layer of learning through the creation process.
 
-**Step 1: Download and Install PyCharm**
-* We recommend the Professional version (free for students).
-* Download here: [JetBrains PyCharm](https://www.jetbrains.com/pycharm/download/?section=windows)
-
-**Step 2: Download and Install Docker Desktop**
-* Required for running the database.
-* Download here: [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-
-**Step 3: Open the Project**
-* Open PyCharm and select **Open**.
-* Select the **"Backend"** folder of the repository.
-
-**Step 4: Run the API**
-* In PyCharm, simply click the **Run** button.
-* The API will start locally. You can view the API documentation at:
-  `http://localhost:8000/docs`
-
-### 2. Running Tests
-To ensure backend stability:
-1. Select the `api_test.py` file in PyCharm.
-2. Select **Run with Coverage**.
-3. You will see the test results and a coverage report appear in the IDE.
+### 2. User Motivation and Accountability
+**The Challenge:** We discovered that a solitary productivity tool (a simple blocker) was often not engaging enough to keep users accountable long-term.
+**The Resolution:** We introduced a "Social-First" architecture. By adding shared sessions and leaderboards, we leveraged peer pressure and competition to maintain user engagement and motivation.
 
 ---
 
