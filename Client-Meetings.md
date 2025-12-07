@@ -74,3 +74,11 @@ The client suggested that we as a team started taking a look about our future pl
 
 ## 3. TODO
 The client asked to receive a demo of our final product as well as a preview of our final presentation before we present our final presentation.
+
+# November 20th 2025, Client Meeting (Scribe: Olivier)
+## Demonstration
+We gave our client a quick demo of our product, running through all the key features as we would during the final presentation, noting that at the time of this meeting we were still missing the leaderboard scoring functionality as well as our interrupt functionality, but both we're planned for the final product.
+## Suggestions
+The client suggested we make a concrete example of a quiz for our presentation to help contextualize the product to our audience. He also mentioned the importance of properly commenting our code before handing in our project.
+## TODO
+The client asked us to create a README outlining the important features of the project.
