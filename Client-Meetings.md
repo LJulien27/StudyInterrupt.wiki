@@ -66,5 +66,11 @@ We then went over our plans for this term (as outlined in more detailed in the "
 The meeting was cancelled last minute due to unforeseen circumstances on the client's side.
 
 # November 6th 2025, Client Meeting (Scribe: Olivier)
-## QA presentation
-We informed our client of how our QA presentation went. The meeting planned for October 23rd (before our presentation the 27th) had to be cancelled due to unforeseen circumstances on the client side, so we ran the client through what we had done for the presentation.
+## 1. QA presentation
+We informed our client of how our QA presentation went. The meeting planned for October 23rd (before our presentation the 27th) had to be cancelled due to unforeseen circumstances on the client side, so we ran the client through what we had done for the presentation. We showed our presentation as well as our testing implementations. We also confirmed that we would not be implementing AI into our product for this term.
+
+## 2. Client suggestions
+The client suggested that we as a team started taking a look about our future plans for this project, and examine the possibility of dedicating time after our degree to work on this project. We also went over the possibility of handing over the project to a different group in a following year's capstone project. The client recommended we be careful, saying we would need a team truly passionate about the project to ensure its left in the right hands.
+
+## 3. TODO
+The client asked to receive a demo of our final product as well as a preview of our final presentation before we present our final presentation.
