@@ -25,7 +25,7 @@ The extension will either be visible at the top right corner of your chrome brow
 ## Step 2: Open the popup
 Clicking on the extension's icon (named _Study Break Extension_) will open the popup in the top right corner of the screen.
 ## Step 3: Access the web app
-Pressing the _Open Web App_ button inside the popup will load the web app into a new tab.
+Pressing the _Open Web App_ button inside the popup will load the web app into a new tab. We are using a free hosting service so you may have to close and reopen the web page to be logged in and be able to create a quiz or start a session.
 
 # Errors:
 You can see errors by clicking the _Errors_ button in the same location as the _Details_ and _Remove_ buttons at _chrome://extensions/_
